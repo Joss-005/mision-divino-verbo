@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta name="description" content="Misión Divino Verbo INPM: una comunidad para crecer en la fe y compartir el Evangelio de Jesucristo. Conoce nuestros horarios de reunión.">
+  <title>Misión Divino Verbo | INPM</title>
+  <style>
+    :root{--ink:#18372f;--muted:#5d6c62;--green:#244f42;--green-dark:#173c32;--cream:#f6f3eb;--paper:#fffdf8;--gold:#d5a348;--line:#dce1d7;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit} .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{padding:18px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff}.brand-mark svg{width:23px;height:23px}.brand-name{font-family:var(--serif);font-size:20px;font-weight:700;line-height:1.15}.brand-sub{display:block;margin-top:4px;font:11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.nav-links{display:flex;align-items:center;gap:28px}.nav-links a{text-decoration:none;font-size:14px;font-weight:700}.nav-links a:hover{color:#9a702e}.nav-cta{border:1px solid var(--green)!important;border-radius:999px;padding:10px 17px}
+    .hero{position:relative;overflow:hidden;padding:74px 0 82px;background:linear-gradient(118deg,#e9eee4 0%,#f6f3eb 56%,#f1e5ca 100%)}.hero:after{content:"";position:absolute;width:470px;height:470px;border-radius:50%;right:-95px;top:-135px;background:radial-gradient(circle at 45% 45%,#f2d797 0 22%,#e8c77e 22.5% 23%,transparent 23.5%),radial-gradient(circle,#e4e9dc 0 54%,transparent 54.5%);opacity:.9}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#8a682d;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1{max-width:670px;margin:19px 0 18px;font:clamp(42px,6vw,76px)/1.02 var(--serif);letter-spacing:-.035em;color:var(--green-dark)}h1 em{font-weight:400;color:#a8792e}.hero-copy{max-width:540px;margin-bottom:27px;color:#4f6258;font-size:18px}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 21px;border-radius:999px;background:var(--green);color:white;text-decoration:none;font-size:14px;font-weight:700;box-shadow:0 8px 20px #18372f20}.button:hover{background:var(--green-dark);transform:translateY(-1px)}.button svg{width:16px}.hero-note{margin:19px 0 0;color:var(--muted);font-size:13px}.hero-art{display:grid;place-items:center;min-height:330px}.sun-card{position:relative;width:min(100%,370px);aspect-ratio:1/1;border:1px solid #ffffffb5;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#fff9e8 0 23%,#e5bd6d 23.5% 24%,#f0dba7 24.5% 49%,#e9eee2 49.5% 50%,#d9e3d3 50.5% 68%,#e3eadf 68.5%);box-shadow:0 24px 70px #213d2d20}.sun-card:before,.sun-card:after{content:"";position:absolute;border:1px solid #ffffffb8;border-radius:50%;inset:9%}.sun-card:after{inset:17%;border-color:#ffffff80}.cross{position:relative;z-index:1;width:80px;height:112px}.cross:before,.cross:after{content:"";position:absolute;display:block;background:var(--green);border-radius:3px;box-shadow:0 8px 18px #173c3225}.cross:before{width:14px;height:100%;left:calc(50% - 7px)}.cross:after{width:75px;height:13px;left:calc(50% - 37.5px);top:31px}.art-caption{position:absolute;z-index:2;bottom:21px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:8px 14px;border:1px solid #e8e2d2;border-radius:999px;background:var(--paper);color:var(--green);font-size:12px;font-weight:700;box-shadow:0 5px 16px #173c3210}
+    .welcome{padding:76px 0 68px}.welcome-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.section-tag{margin-bottom:13px;color:#9b7435;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.welcome h2,.schedule h2{margin-bottom:0;font:clamp(32px,4vw,48px)/1.12 var(--serif);letter-spacing:-.025em;color:var(--green-dark)}.welcome-copy{max-width:630px;color:#526359;font-size:17px}.welcome-copy p:last-child{margin-bottom:0}.welcome-quote{margin-top:24px;padding:15px 20px;border-left:3px solid var(--gold);color:var(--green-dark);font:italic 20px/1.45 var(--serif)}
+    .schedule{padding:72px 0 82px;background:var(--green-dark);color:white}.schedule-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:33px}.schedule .section-tag{color:#e2bd75}.schedule h2{color:white}.schedule-intro{max-width:300px;margin:0;color:#cad6ce;font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.event{min-height:210px;padding:25px;border:1px solid #ffffff25;border-radius:16px;background:#ffffff0b}.event-day{display:inline-block;margin-bottom:23px;padding:6px 10px;border-radius:999px;background:#ffffff15;color:#f0d493;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.event h3{margin-bottom:7px;font:24px/1.2 var(--serif)}.event p{margin:0;color:#cbd7ce;font-size:14px}.event-time{display:flex;align-items:center;gap:9px;margin-top:19px;color:#fff;font-weight:700;font-size:15px}.event-time svg{width:17px;color:#e3c57f}
+    .closing{padding:69px 0;text-align:center}.closing-inner{max-width:730px;margin:auto}.closing h2{margin-bottom:12px;font:clamp(31px,4vw,45px)/1.13 var(--serif);color:var(--green-dark)}.closing p{margin-bottom:0;color:var(--muted);font-size:16px}.footer{padding:22px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px}.footer strong{color:var(--green)}
+    @media(max-width:760px){.wrap{width:min(100% - 32px,560px)}.topbar{padding:14px 0}.nav{align-items:flex-start}.brand-name{font-size:18px}.nav-links{gap:10px}.nav-links a:not(.nav-cta){display:none}.nav-cta{padding:9px 13px;font-size:12px!important}.hero{padding:54px 0 48px}.hero-grid{grid-template-columns:1fr;gap:12px}.hero-copy{font-size:16px}.hero-art{min-height:240px}.sun-card{width:230px}.cross{height:83px;width:60px}.cross:before{width:11px;left:calc(50% - 5.5px)}.cross:after{width:56px;height:10px;left:calc(50% - 28px);top:24px}.art-caption{bottom:12px}.welcome{padding:55px 0}.welcome-grid{grid-template-columns:1fr;gap:18px}.welcome-copy{font-size:16px}.welcome-quote{font-size:18px}.schedule{padding:55px 0}.schedule-head{display:block}.schedule-intro{margin-top:14px}.cards{grid-template-columns:1fr;gap:12px}.event{min-height:0;padding:20px}.event-day{margin-bottom:14px}.event-time{margin-top:14px}.closing{padding:53px 0}.footer-inner{flex-direction:column;gap:5px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;transform:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Misión Divino Verbo, inicio">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M6 9h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span class="brand-name">Misión Divino Verbo<span class="brand-sub">Iglesia · INPM</span></span>
+      </a>
+      <div class="nav-links"><a href="#nosotros">Conócenos</a><a href="#reuniones" class="nav-cta">Horarios de reunión</a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid wrap">
+        <div>
+          <span class="eyebrow">Una comunidad de fe</span>
+          <h1>Crecer juntos.<br><em>Compartir esperanza.</em></h1>
+          <p class="hero-copy">Somos la Misión Divino Verbo de la INPM: una comunidad que busca seguir a Jesucristo, crecer en la fe y compartir su Evangelio.</p>
+          <a class="button" href="#reuniones">Conoce nuestros horarios <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <p class="hero-note">Hay un lugar para ti y tu familia.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="sun-card"><span class="cross"></span><span class="art-caption">La Palabra que nos une</span></div></div>
+      </div>
+    </section>
+    <section class="welcome" id="nosotros">
+      <div class="welcome-grid wrap">
+        <div><p class="section-tag">Bienvenidos</p><h2>Un espacio para encontrarnos y crecer</h2></div>
+        <div class="welcome-copy"><p>En la Misión Divino Verbo nos reunimos para orar, aprender de la Palabra y adorar a Dios. Queremos caminar juntos en la fe y compartir el Evangelio de Jesucristo.</p><p>Te invitamos a acompañarnos en nuestras reuniones semanales.</p><div class="welcome-quote">“Lámpara es a mis pies tu palabra, y lumbrera a mi camino.”</div></div>
+      </div>
+    </section>
+    <section class="schedule" id="reuniones">
+      <div class="wrap">
+        <div class="schedule-head"><div><p class="section-tag">Acompáñanos</p><h2>Horarios de reunión</h2></div><p class="schedule-intro">Nos reunimos cada semana para orar, aprender y adorar juntos.</p></div>
+        <div class="cards">
+          <article class="event"><span class="event-day">Jueves</span><h3>Servicio de oración</h3><p>Un tiempo para reunirnos en oración.</p><div class="event-time"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>6:00 p. m.</div></article>
+          <article class="event"><span class="event-day">Domingo</span><h3>Escuela de formación cristiana</h3><p>Aprendemos y crecemos en la fe.</p><div class="event-time"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>10:00 a. m.</div></article>
+          <article class="event"><span class="event-day">Domingo</span><h3>Culto vespertino</h3><p>Adoramos a Dios y compartimos su Palabra.</p><div class="event-time"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>6:00 p. m.</div></article>
+        </div>
+      </div>
+    </section>
+    <section class="closing"><div class="closing-inner wrap"><h2>Nos dará gusto reunirnos contigo</h2><p>Ven como eres. Será un gusto compartir contigo un tiempo de fe, oración y comunidad.</p></div></section>
+  </main>
+  <footer class="footer"><div class="footer-inner wrap"><span><strong>Misión Divino Verbo</strong> · INPM</span><span>Compartiendo el Evangelio de Jesucristo</span></div></footer>
+</body>
+</html>
